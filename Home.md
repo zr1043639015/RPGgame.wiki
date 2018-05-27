@@ -1,1 +1,1 @@
-Welcome to the RPGgame wiki!
+资源
