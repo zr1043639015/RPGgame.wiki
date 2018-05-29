@@ -6,6 +6,8 @@
 
 资源页4 http://www.6m5m.com/index.php
 
+怪物素材 http://www.aigei.com/view/71449.html
+
 QT界面切换  https://blog.csdn.net/hanzhen7541/article/details/78825799
 
 QT生成exe https://blog.csdn.net/zk65645/article/details/54798911
