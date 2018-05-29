@@ -8,6 +8,12 @@
 
 怪物素材 http://www.aigei.com/view/71449.html
 
+人物素材 http://www.aigei.com/view/153.html
+
+道具素材 
+
+地图素材
+
 QT界面切换  https://blog.csdn.net/hanzhen7541/article/details/78825799
 
 QT生成exe https://blog.csdn.net/zk65645/article/details/54798911
