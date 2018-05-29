@@ -1,6 +1,6 @@
 资源页1  http://www.aigei.com/game-code/code/c_c/
 
-资源页2（任务行走图） https://tieba.baidu.com/p/2833008853
+资源页2（人物行走图） https://tieba.baidu.com/p/2833008853
 
 资源页3（老师之前的例子）https://blog.csdn.net/jupeizhong/article/list/1
 
